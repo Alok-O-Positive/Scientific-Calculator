@@ -1,0 +1,6 @@
+{
+  "name": "Scientific Calculator",
+  "description": "Scientific calculator with graphing functions, unit conversions, and advanced trigonometric operations",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
